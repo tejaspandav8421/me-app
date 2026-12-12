@@ -1,0 +1,59 @@
+/* =====================================================================
+   S4S design tokens · Surya Path
+   Source: S4S Technologies Brand Guidebook
+   Core: Green #6AA64A · Lime #9DCB3B · Teal #66A895 · Charcoal #464548
+   Secondary: Sage #D6E4D3 · Mint #DBEDE8 · Grey #6C696D
+   Typeface: Poppins (Bold titles, Medium subtitles, Regular body, Italic highlights)
+   Three functional additions (not in the guidebook, see docs/DESIGN-TOKENS.md):
+   deep green for small text, attention amber, safety red.
+   ===================================================================== */
+:root {
+  /* core palette */
+  --color-green: #6aa64a;
+  --color-lime: #9dcb3b;
+  --color-teal: #66a895;
+  --color-charcoal: #464548;
+  /* secondary palette */
+  --color-sage: #d6e4d3;
+  --color-mint: #dbede8;
+  --color-grey: #6c696d;
+  /* functional additions */
+  --color-green-text: #336826;   /* brand green deepened: 6.7:1 on white, 5.1:1 on sage */
+  --color-warn: #7a5200;         /* attention text: 6.1:1 on --color-warn-bg */
+  --color-warn-bg: #fcf1d6;
+  --color-warn-mark: #edbb45;    /* grade B, moist bags, deductions */
+  --color-warn-line: #f1d79a;
+  --color-alert: #b3261e;        /* safety and "work has stopped" only */
+  --color-alert-bg: #fbe9e7;
+  /* neutrals used by components */
+  --color-white: #ffffff;
+  --color-soft: #f6faf5;         /* column / list backgrounds on desk */
+  --color-dash: #c9d8c6;         /* dashed "to do" outlines */
+  --color-muted: #8e8b90;        /* disabled text */
+  --color-disabled: #eef2ed;
+  --color-rej-bg: #eeedef;
+
+  /* gradients from the guidebook */
+  --grad: linear-gradient(90deg, #6aa64a, #9dcb3b);
+  --grad-v: linear-gradient(0deg, #6aa64a, #9dcb3b);
+  --grad-soft: linear-gradient(90deg, #dbede8, #9dcb3b);
+
+  /* type */
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+
+  /* radii */
+  --r-xs: 9px;
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 28px;
+
+  /* layout */
+  --app-w: 430px;   /* phone column; centred on larger screens */
+  --dock-h: 84px;
+  --desk-side: 236px;
+
+  /* icon colours (S4S icon set reads these) */
+  --icon-stroke: #6aa64a;
+  --icon-fill: #dbede8;
+}
